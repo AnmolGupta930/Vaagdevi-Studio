@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaagdevi pattern studio</title>
+<meta name="claude:search" content="A brand design tool for VISTAR (Vaagdevi). A person makes a pattern from the brand's petal curve, turns it into a post, story, cover or banner with text or a photo, picks a logo scheme, and exports PNG, JPG or SVG. Purple and blue layered curves; three steps with a live canvas, like a small brand template editor or poster maker.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23551BB5' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23E0C4FF' d='M0 10c10 0 15 5 16 14 1-9 6-14 16-14v8c-10 0-15 4-16 12C15 22 10 18 0 18z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <svg class="mark" viewBox="0 0 131.102 137.311" role="img" aria-label="VISTAR"><path id="mark"/></svg>
+  <label class="name"><span class="vh">Design name</span><input id="name" maxlength="60" autocomplete="off"></label>
+  <button id="designs" class="btn">My designs</button>
+  <span class="grow"></span>
+  <button id="undo" class="ico" aria-label="Undo" title="Undo"><svg viewBox="0 0 24 24"><path d="M8 5 4 9l4 4M4 9h10a5 5 0 0 1 0 10h-3"/></svg></button>
+  <button id="redo" class="ico" aria-label="Redo" title="Redo"><svg viewBox="0 0 24 24"><path d="m16 5 4 4-4 4M20 9H10a5 5 0 0 0 0 10h3"/></svg></button>
+  <button id="export" class="btn dark">Export</button>
+</header>
+<div class="app">
+  <aside class="panel">
+    <nav id="steps" aria-label="Steps"></nav>
+    <div id="panel" class="scroll"></div>
+    <div class="foot"><button id="next" class="btn main"></button></div>
+  </aside>
+  <main>
+    <div class="fit" id="fit"><div id="art" role="img" aria-label="Your design"></div></div>
+    <div class="bar" role="toolbar" aria-label="Flip and colour" id="bar"></div>
+  </main>
+  <aside class="rail"><h2 id="railTitle"></h2><div id="rail"></div></aside>
+</div>
+<dialog id="dlgExport" aria-labelledby="exTitle"></dialog>
+<dialog id="dlgDesigns" aria-labelledby="dsTitle"></dialog>
+<div id="toast" role="status"></div>
+<input type="file" id="filePhoto" accept="image/png,image/jpeg,image/webp" hidden>
+<input type="file" id="fileOpen" accept=".json,application/json" hidden>
+<script src="logos.js"></script>
+<script src="fontdata.js"></script>
+<script src="text.js"></script>
+<script src="engine.js"></script>
+<script src="draw.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
